@@ -30,7 +30,7 @@ linux-kernel-cmdline = { workspace = true }
 # This is a git dependency — not published to crates.io.
 # When updating, also check the bcvk-qemu Cargo.toml for its own
 # dependency versions (cap-std-ext, etc.) to avoid conflicts.
-bcvk-qemu = { git = "https://github.com/bootc-dev/bcvk", rev = "0954cb338a65a460d297cba93b42f7917e921df1" }
+bcvk-qemu = { git = "https://github.com/bootc-dev/bcvk", rev = "0f676c71459b9435ca1b2b0f72ffb73211d73089" }
 data-encoding = "2.9"
 indicatif = { workspace = true }
 libtest-mimic = "0.8.0"
